@@ -1,0 +1,25 @@
+# kite-tui default configuration
+# Copy to ~/.config/kite-tui/config.toml and edit
+
+[kite]
+api_key = ""
+api_secret = ""
+
+[app]
+# Refresh interval for positions/holdings (in seconds)
+refresh_interval_secs = 30
+# Tick interval for UI rendering (in milliseconds)
+tick_rate_ms = 250
+
+[watchlist]
+# Add instruments to watch live prices
+# Find instrument_token from https://api.kite.trade/instruments
+# or use: curl "https://api.kite.trade/instruments/NSE" | grep "SYMBOL"
+instruments = [
+  { token = 408065,  symbol = "INFY",     exchange = "NSE" },
+  { token = 884737,  symbol = "RELIANCE", exchange = "NSE" },
+  { token = 2953217, symbol = "TCS",      exchange = "NSE" },
+  { token = 341249,  symbol = "HDFCBANK", exchange = "NSE" },
+  { token = 1270529, symbol = "ICICIBANK",exchange = "NSE" },
+  { token = 738561,  symbol = "NIFTY 50", exchange = "NSE" },
+]
